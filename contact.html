@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="email=no, telephone=no, address=no">
+  <title>Connect & Contact | WebWorldBD</title>
+    <link rel="icon" type="image/png" href="./assets/logo.png?v=2">
+  <link rel="apple-touch-icon" href="./assets/logo.png?v=2">
+  <meta property="og:image" content="https://webworldbdbd.github.io/WebWorldBD/assets/logo.png?v=2">
+  <meta name="twitter:image" content="https://webworldbdbd.github.io/WebWorldBD/assets/logo.png?v=2">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./css/style.css?v=4.4">
+</head>
+<body class="site-premium min-h-screen flex flex-col justify-between relative overflow-x-hidden">
+
+  <!-- Ambient 3D Blurred Gradient Orbs Background -->
+  <div class="contact-orbs-container" aria-hidden="true">
+    <div class="contact-orb orb-sky"></div>
+    <div class="contact-orb orb-purple"></div>
+    <div class="contact-orb orb-pink"></div>
+  </div>
+
+  <!-- Shared Header -->
+  <div id="header-root"></div>
+
+  <!-- Main Content -->
+  <main class="relative z-10 flex-grow pt-8 pb-32 md:pb-20 px-4 max-w-4xl mx-auto w-full space-y-10 animate-fade-in-up">
+    <!-- Top Section -->
+    <div class="text-center space-y-4 relative z-10">
+      <div class="inline-flex items-center justify-center">
+        <span class="badge-3d-glossy px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest text-sky-600 dark:text-sky-300 shadow-sm" data-i18n="getInTouchBadge">
+          Get In Touch
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-4xl font-black text-slate-900 dark:text-white tracking-tight leading-snug contact-3d-heading" data-i18n="contactHeading">
+        Let's Build Something Great Together!
+      </h1>
+
+      <p class="text-xs md:text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto font-medium leading-relaxed" data-i18n="contactText">
+        Ready to take your business online or start a new project? Contact me today for a free consultation.
+      </p>
+    </div>
+
+    <!-- Contact Grid (Single column mobile, two columns tablet/desktop) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- 1. Email Support -->
+      <a
+        href="mailto:saripofficialsupport@gmail.com"
+        class="contact-card-3d card-brand-email p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.05s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-email shrink-0 flex items-center justify-center">
+            <i class="fa-solid fa-envelope text-lg text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="emailSupport">
+              EMAIL SUPPORT
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              saripofficialsupport@gmail.com
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            class="btn-copy-card w-8 h-8 rounded-full flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-sky-500 dark:hover:text-sky-400 transition-colors"
+            data-copy="saripofficialsupport@gmail.com"
+            title="Copy Email"
+            aria-label="Copy Email"
+          >
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-sky-500 transition-colors"></i>
+          </div>
+        </div>
+      </a>
+
+      <!-- 2. Phone Number -->
+      <a
+        href="tel:+8801342697743"
+        class="contact-card-3d card-brand-phone p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.1s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-phone shrink-0 flex items-center justify-center">
+            <i class="fa-solid fa-phone text-lg text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="phoneNumber">
+              PHONE NUMBER
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              +8801342697743
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            class="btn-copy-card w-8 h-8 rounded-full flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors"
+            data-copy="+8801342697743"
+            title="Copy Phone Number"
+            aria-label="Copy Phone Number"
+          >
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+          </div>
+        </div>
+      </a>
+
+      <!-- 3. WhatsApp Message -->
+      <a
+        href="https://wa.me/8801342697743"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-whatsapp p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.15s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-whatsapp shrink-0 flex items-center justify-center">
+            <i class="fa-brands fa-whatsapp text-xl text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="whatsappMessage">
+              WHATSAPP MESSAGE
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              +8801342697743
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            class="btn-copy-card w-8 h-8 rounded-full flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors"
+            data-copy="+8801342697743"
+            title="Copy WhatsApp Number"
+            aria-label="Copy WhatsApp Number"
+          >
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+          </div>
+        </div>
+      </a>
+
+      <!-- 4. Support Hotline -->
+      <a
+        href="tel:+8809658183506"
+        class="contact-card-3d card-brand-hotline p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.2s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-hotline shrink-0 flex items-center justify-center">
+            <i class="fa-solid fa-headset text-lg text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="supportHotline">
+              SUPPORT HOTLINE
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              +8809658183506
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            class="btn-copy-card w-8 h-8 rounded-full flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+            data-copy="+8809658183506"
+            title="Copy Support Hotline"
+            aria-label="Copy Support Hotline"
+          >
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-blue-500 transition-colors"></i>
+          </div>
+        </div>
+      </a>
+
+      <!-- 5. Telegram Support -->
+      <a
+        href="https://t.me/saripsupportBD"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-telegram p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.25s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-telegram shrink-0 flex items-center justify-center">
+            <i class="fa-brands fa-telegram text-xl text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="telegramSupport">
+              TELEGRAM SUPPORT
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              @saripsupportBD
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            class="btn-copy-card w-8 h-8 rounded-full flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-sky-500 dark:hover:text-sky-400 transition-colors"
+            data-copy="@saripsupportBD"
+            title="Copy Telegram Handle"
+            aria-label="Copy Telegram Handle"
+          >
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-sky-500 transition-colors"></i>
+          </div>
+        </div>
+      </a>
+
+      <!-- 6. LinkedIn Profile -->
+      <a
+        href="https://www.linkedin.com/in/sh-sarip-4066b2431"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-linkedin p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.3s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-linkedin shrink-0 flex items-center justify-center">
+            <i class="fa-brands fa-linkedin text-xl text-white"></i>
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="linkedinProfile">
+              LINKEDIN PROFILE
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              https://www.linkedin.com/in/sh-sarip-4066b2431
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-blue-600 transition-colors"></i>
+        </div>
+      </a>
+
+      <!-- 7. Fiverr Profile -->
+      <a
+        href="https://www.fiverr.com/s/0DbA3ok"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-fiverr p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.35s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-fiverr shrink-0 flex items-center justify-center text-white font-black text-sm">
+            fi
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="fiverrProfile">
+              FIVERR PROFILE
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              https://www.fiverr.com/s/0DbA3ok
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+        </div>
+      </a>
+
+      <!-- 8. Web Development Fiverr Gig -->
+      <a
+        href="https://www.fiverr.com/s/8xzaXEp"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-fiverr p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.4s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-fiverr shrink-0 flex items-center justify-center text-white font-black text-sm">
+            fi
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="webDevelopment">
+              WEB DEVELOPMENT
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              https://www.fiverr.com/s/8xzaXEp
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+        </div>
+      </a>
+
+      <!-- 9. Android App Dev Fiverr Gig -->
+      <a
+        href="https://www.fiverr.com/s/vbvDpkL"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card-3d card-brand-fiverr p-4 rounded-[20px] flex items-center justify-between group cursor-pointer relative overflow-hidden"
+        style="animation-delay: 0.45s;"
+      >
+        <div class="flex items-center gap-3.5 overflow-hidden flex-1 mr-2">
+          <div class="contact-icon-tile tile-fiverr shrink-0 flex items-center justify-center text-white font-black text-sm">
+            fi
+          </div>
+          <div class="overflow-hidden flex-1">
+            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-0.5" data-i18n="androidAppDev">
+              ANDROID APP DEVELOPMENT
+            </p>
+            <p class="text-xs md:text-sm font-bold text-slate-900 dark:text-white truncate">
+              https://www.fiverr.com/s/vbvDpkL
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-action-btn w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+        </div>
+      </a>
+    </div>
+
+    <!-- SOCIAL NETWORKS Section -->
+    <div class="pt-8 border-t border-slate-200/60 dark:border-slate-800/60 text-center">
+      <div class="social-title-row flex items-center justify-center gap-4 max-w-md mx-auto mb-[20px]">
+        <div class="social-title-line line-left flex-1 h-px"></div>
+        <h3 class="social-title-text text-xs font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400 shrink-0" data-i18n="socialNetworks">
+          SOCIAL NETWORKS
+        </h3>
+        <div class="social-title-line line-right flex-1 h-px"></div>
+      </div>
+
+      <div class="social-buttons-container flex flex-wrap items-center justify-center gap-[14px]">
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Facebook"
+          class="social-sphere sphere-facebook flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a
+          href="https://tiktok.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="TikTok"
+          class="social-sphere sphere-tiktok flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a
+          href="https://t.me/saripsupportBD"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Telegram"
+          class="social-sphere sphere-telegram flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sh-sarip-4066b2431"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="LinkedIn"
+          class="social-sphere sphere-linkedin flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a
+          href="mailto:saripofficialsupport@gmail.com"
+          title="Gmail"
+          class="social-sphere sphere-gmail flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a
+          href="https://wa.me/8801342697743"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="WhatsApp"
+          class="social-sphere sphere-whatsapp flex items-center justify-center text-white cursor-pointer"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a
+          href="https://www.fiverr.com/s/0DbA3ok"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Fiverr"
+          class="social-sphere sphere-fiverr flex items-center justify-center text-white cursor-pointer"
+        >
+          <span class="font-black text-sm leading-none">fi</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="footer-root"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

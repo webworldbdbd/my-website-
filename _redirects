@@ -1,0 +1,3 @@
+# Cloudflare Pages Redirects & Rewrites
+# Cloudflare Pages automatically serves clean URLs (e.g. /admin -> admin.html).
+# Clean URL 200 rewrites were removed to prevent loop conflicts with Cloudflare built-in behavior.

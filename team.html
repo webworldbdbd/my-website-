@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>টিম প্যানেল | WebWorldBD</title>
+<style>
+body{font-family:sans-serif;background:#0f172a;color:#e2e8f0;max-width:640px;margin:auto;padding:14px}
+input,select,textarea,button{width:100%;box-sizing:border-box;padding:10px;margin:4px 0;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#fff}
+button{background:#0369a1;cursor:pointer}[hidden]{display:none}.card{border:1px solid #334155;border-radius:12px;padding:10px;margin:8px 0;overflow-wrap:anywhere}
+</style></head><body>
+<h2>WebWorldBD টিম প্যানেল</h2><p id="msg" role="status"></p>
+<div id="login"><input id="email" type="email" placeholder="ইমেইল"><input id="pass" type="password" placeholder="পাসওয়ার্ড"><button id="in">লগইন</button></div>
+<div id="app" hidden><button id="out">লগআউট</button>
+<div id="profile" class="card" hidden></div>
+<div id="stats" class="card" hidden></div>
+<div id="control" hidden><label><input id="maint" type="checkbox" style="width:auto"> Maintenance Mode</label></div>
+<div id="owner" hidden><h3>টিম (অ্যাডমিন)</h3><input id="nEmail" type="email" placeholder="নতুন সদস্যের ইমেইল"><input id="nPass" type="password" placeholder="পাসওয়ার্ড (কমপক্ষে ৮ অক্ষর)"><select id="nRole"><option value="staff">স্টাফ</option><option value="managers">ম্যানেজার (সর্বোচ্চ ৩)</option></select><button id="add">যোগ করুন</button><div id="members"></div></div>
+<section id="sec-chat"><h3>চ্যাট</h3><div id="chats"></div><div id="thread" hidden><h4 id="who"></h4><div id="chatControl" hidden><button id="chatClose">চ্যাট বন্ধ / খোলা</button><button id="chatBlock">চ্যাট ব্লক / আনব্লক</button></div><div id="messages"></div><textarea id="reply" placeholder="উত্তর লিখুন"></textarea><button id="send">পাঠান</button></div>
+</section><section id="sec-projects"><h3>প্রজেক্ট</h3><details id="newOrder"><summary>নতুন অর্ডার নিন</summary><input id="oName" maxlength="80" placeholder="ক্লায়েন্টের নাম"><input id="oMobile" maxlength="20" placeholder="মোবাইল"><input id="oCat" maxlength="80" placeholder="কাজের ধরন"><textarea id="oReq" maxlength="3000" placeholder="বিবরণ"></textarea><button id="order">অর্ডার সেভ</button></details><div id="projects"></div></section>
+<div id="section-content" hidden></div></div>
+<script type="module" src="./js/team.js"></script></body></html>
